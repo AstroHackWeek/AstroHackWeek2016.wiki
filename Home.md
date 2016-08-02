@@ -1,12 +1,28 @@
-Welcome to the AstroHackWeek2016 wiki!
+# Astro Hack Week 2016 Wiki
+
+The Astro Hack Week will take place from Aug 29 - Sept 2 at UC Berkeley.
+For more information, see the [Hack Week Website](http://astrohackweek.org/).
 
 
-## Potential Topics
+### Quick Info
+- This will take place **Mon-Fri** in ...
+- Doors open at 8:30am each morning (Monday-Friday), and we will start the morning sessions at **9:00am sharp.**
+- **Wednesday** evening...
+- The schedule for Astro Hack Week 2016 can be found on the [Program](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Program) page
+- If you're around Sunday evening Aug 28, we will have an informal meetup at...
+- For information on wireless access, you can either use Eduroam, if it's available to you, or use the CalVisitor network.
 
-(Not necessarily all a full day)
+### More Information
 
-- PyData stack
-- Parameter estimation & optimization -- Uros Seljak & Grigor Aslanyan
-- Machine Learning
-- Bayesian stats
-- (Big) data management / using databases
+This wiki is set up for all participants to use, read and edit. All you need is to sign-in with your GitHub account, and you can click the "Edit" button in the upper-right of the page.
+
+If you are registered for the hack week, please take a minute to do the following:
+
+- Add your name to the [Participants List](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Participants) page
+- Have an idea for a project to collaborate on? Add it to the [Hackpad](https://hackpad.com/Astro-Hack-Week-2016-Hack-Index-PlmbAyVqqtQ)
+- New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/The-Hacker's-Guide-to-Hacking)
+- Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Breakouts) page
+- Interested in Berkeley/San Francisco night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Evening-Outing-Ideas) page
+- Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
+
+The success of this hack week is up to you: come prepared to collaborate on some awesome new topics!
