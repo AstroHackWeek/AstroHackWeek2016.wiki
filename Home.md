@@ -20,7 +20,7 @@ If you are registered for the hack week, please take a minute to do the followin
 
 - Add your name to the [Participants List](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Participants) page
 - Have an idea for a project to collaborate on? Add it to the [Hackpad](https://hackpad.com/Astro-Hack-Week-2016-Hack-Index-PlmbAyVqqtQ)
-- New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/The-Hacker's-Guide-to-Hacking)
+- New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Hacking-Central)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Breakouts) page
 - Interested in Berkeley/San Francisco night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Evening-Outing-Ideas) page
 - Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
