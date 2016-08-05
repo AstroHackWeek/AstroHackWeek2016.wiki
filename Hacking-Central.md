@@ -10,7 +10,7 @@ Your one stop shop for all your hacking needs.
 
 ## Schedule
 
-* Meet every day at **1:30pm** in [LOCATION TBD]() ([map](http://maps.google.com)). Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
+* Meet every day at **1:30pm**. Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
 
 * Regroup at **5:30pm** for the day's **wrap-up**: volunteer to present what you've built, if you want, 1 minute each. Your products will need URLs: your notes on hackpad will enable this, at minimum.
 
