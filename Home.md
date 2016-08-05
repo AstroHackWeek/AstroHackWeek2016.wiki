@@ -8,7 +8,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 
 - The workshop will take place Monday - Friday in the Berkeley Institute for Data Science (BIDS): [Location & Directions](https://bids.berkeley.edu/about/directions-and-travel)
 - Doors open at 8:30am each morning for breakfast, and we will start the morning sessions at **9:00am sharp.**
-- The schedule for Astro Hack Week 2016 can be found on the website: [Schedule](https://astrohackweek.org/#three)
+- The schedule for Astro Hack Week 2016 can be found on the website: [Schedule](http://astrohackweek.org/#three)
 - Breakfast, Lunch and snacks will be provided each day.
 - Wednesday afternoon and evening we will travel into San Francisco for hacking and a reception and dinner at GitHub HQ.
 - If you're around Sunday evening Aug 28, we will have an informal meetup at a local bar, location TBD.
