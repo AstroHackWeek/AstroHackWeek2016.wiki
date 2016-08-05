@@ -1,5 +1,3 @@
-# Evening Outing Ideas
-
 *"Why go out when you can stay in and hack?"* — @davidwhogg or, in other words, let's find some bars with wifi!
 
 [Map of nearby bars amenable to hacking](https://www.google.com/maps/d/viewer?mid=1BIghU_G6Q5TfxDGa960mjQKU1PU&hl=en)
