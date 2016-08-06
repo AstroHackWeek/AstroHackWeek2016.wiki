@@ -10,7 +10,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 - Doors open at 8:30am each morning for breakfast, and we will start the morning sessions at **9:00am sharp.**
 - The schedule for Astro Hack Week 2016 can be found on the website: [Schedule](http://astrohackweek.org/#three)
 - Breakfast, Lunch and snacks will be provided each day.
-- Wednesday afternoon and evening we will travel into San Francisco for hacking and a reception and dinner at GitHub HQ.
+- Wednesday afternoon and evening we will travel into San Francisco for hacking and a reception and dinner at GitHub HQ: [[Details|Wednesday outing to GitHub]]
 - If you're around Sunday evening Aug 28, we will have an informal meetup at a local bar, location TBD.
 - WiFi: you can either use Eduroam, if it's available to you, or use the CalVisitor network.
 
