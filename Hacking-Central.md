@@ -16,7 +16,7 @@ Your one stop shop for all your hacking needs.
 
 * Do not be afraid to hack long into the night: it's expensive to travel to Berkeley, so make sure you get your money's worth.
 
-* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via the back wall. Let Phil or Daniela know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
+* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard. Let Phil or Kyle know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
 
 * In the final wrap-up on Friday, *everyone presents*. This means you will need to have whatever you want to show logged on the hackpad and/or checked in! And if you just want to say what you got out of the week, that's cool too. Note that Friday's wrap-up is a **celebration** :-)
 
