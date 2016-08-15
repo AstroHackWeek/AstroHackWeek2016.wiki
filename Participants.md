@@ -19,3 +19,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Brigitta Sipocz [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/bsipocz) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/astrobrigi)
 - [Rafael Martínez-Galarza](https://www.cfa.harvard.edu/~jmartine/Welcome.html/) (CfA) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/juramaga/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/juramaga/)
 - Jessie Dotson (NASA Ames Research Center)
+- [Dan Foreman-Mackey](http://dfm.io) (UW) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/dfm) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/exoplaneteer)
