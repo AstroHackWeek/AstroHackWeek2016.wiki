@@ -23,4 +23,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Celine Tchernin](Heidelberg University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/tcherninceline)
 - [Sara Camnasio](NYU/American Museum of Natural History) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/scamnasio) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/saracamnasio/)
 - [Lucas F. Secco](https://www.physics.upenn.edu/people/graduate-students/lucas-secco) (University of Pennsylvania) 
-- Alex Malz (NYU) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/aimalz)
+- [Alex Malz](http://www.ccpp.nyu.edu/Alex_Malz.html) (NYU) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/aimalz)
