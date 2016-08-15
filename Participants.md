@@ -22,4 +22,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Dan Foreman-Mackey](http://dfm.io) (UW) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/dfm) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/exoplaneteer)
 - [Celine Tchernin](Heidelberg University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/tcherninceline)
 - [Sara Camnasio](NYU/American Museum of Natural History) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/scamnasio) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/saracamnasio/)
-- [Lucas Secco](https://www.physics.upenn.edu/people/graduate-students/lucas-secco) (University of Pennsylvania) 
+- [Lucas F. Secco](https://www.physics.upenn.edu/people/graduate-students/lucas-secco) (University of Pennsylvania) 
