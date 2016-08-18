@@ -25,3 +25,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Lucas F. Secco](https://www.physics.upenn.edu/people/graduate-students/lucas-secco) (University of Pennsylvania) 
 - [Alex Malz](http://www.ccpp.nyu.edu/Alex_Malz.html) (NYU) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/aimalz)
 - Maria Elidaiana da S. Pereira (Brazilian Center for Physics Research - CBPF) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/MariaElidaiana) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/mariaelidaiana)
+- [Jiang Minzhi](UNC-CH) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/zjgbz) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/KMinky)
