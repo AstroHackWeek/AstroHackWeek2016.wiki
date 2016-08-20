@@ -29,3 +29,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Adrian Price-Whelan](http://adrian.pw) (Princeton) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/adrn) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/adrianprw)
 - Oleg Burgueño (Universidad de Guanajuato)
 - Zaki Ali (UC Berkeley) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/zakiali)
+- Sophia Milanov (Heidelberg University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/sophiamilanov)
