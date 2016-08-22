@@ -1,6 +1,6 @@
 Are you an expert on a topic that we're not covering in the morning sessions? Would you like a chance to share this expertise with others during our afternoon unconference times? Feel free to list your name and your topic here, as well as what time during the week you'd like to break out. There is nothing else scheduled during the afternoon hack times, so feel free!
 
-* Your Idea Here. **Your Name Here**
+* Intro to docker: How software containers can help you use old/bad software and run data services. **Casey Law**
 
 
 
