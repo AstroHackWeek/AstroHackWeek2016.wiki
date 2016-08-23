@@ -31,3 +31,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Zaki Ali (UC Berkeley)[ ![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/zakiali)
 - Sophia Milanov (Heidelberg University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/sophiamilanov)       
 - [Casey Law](http://caseyjlaw.github.io) (UC Berkeley) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/caseyjlaw)       
+-[Vinayak Mathur] (https://in.linkedin.com/in/vin101) (Manipal University)
