@@ -33,3 +33,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Casey Law](http://caseyjlaw.github.io) (UC Berkeley) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/caseyjlaw)       
 - [Vinayak Mathur] (https://in.linkedin.com/in/vin101) (Manipal University)
 - [Jennifer Sobeck] (UVA)
+- [Zach Pace](zpace.github.io) (UWisc) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (github.com/zpace) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/zpacefromspace)
