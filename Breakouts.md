@@ -4,6 +4,9 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 
 * **Astronomy on the GPU**: Getting started writing code to use GPUs, and the problems that can benefit. *TEACHER NEEDED*
 
+* **3-D dust modeling in the Milky Way**: This is an important subject, with lots of potentially simple near-future projects; discussion could be valuable. *David W. Hogg*
+
+* **The Gaia First Data Release**: What is it, and why could you care? *TEACHER NEEDED*
 
 ### Last years' breakouts:
 
