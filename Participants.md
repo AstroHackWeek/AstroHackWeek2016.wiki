@@ -34,3 +34,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Vinayak Mathur] (https://in.linkedin.com/in/vin101) (Manipal University)
 - [Jennifer Sobeck] (UVA)
 - [Zach Pace](http://zpace.github.io) (UWisc) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (http://www.github.com/zpace) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/zpacefromspace)
+- [Rodolfo "Rudy" Montez](http://rudyphd.com) (SAO) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/rudyphd) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/rudy_phd)
