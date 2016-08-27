@@ -11,7 +11,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 - The schedule for Astro Hack Week 2016 can be found on the website: [Schedule](http://astrohackweek.org/#three)
 - Breakfast, Lunch and snacks will be provided each day.
 - Wednesday afternoon and evening we will travel into San Francisco for hacking and a reception and dinner at GitHub HQ: [[Details|Wednesday outing to GitHub]]
-- If you're around Sunday evening Aug 28, we will have an informal meetup at a local bar, location TBD.
+- If you're around Sunday evening Aug 28, we will have an informal meetup at [Jupiter Bar & Restaurant](https://goo.gl/maps/pX2Whz7a6gA2). We'll be in the outdoor area in the back starting around 8pm.
 - WiFi: you can either use Eduroam, if it's available to you, or use the CalVisitor network.
 
 ### More Information
