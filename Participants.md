@@ -38,3 +38,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Franco N. Bellomo (National University of Río Cuarto) [![github  icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/fnbellomo/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/fnbellomo)
 - [Layne Price]( http://www.layneprice.com) (Carnegie Mellon) [![github  icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/laynep/)
 - [Madhura Killedar](https://www.burnet.edu.au/staff_members/468_madhura_killedar) (Burnet Institute) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/DrMud) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/piccolomud)
+- [Bridget Bertoni] (Stanford)
