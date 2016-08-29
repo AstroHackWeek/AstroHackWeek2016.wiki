@@ -31,7 +31,7 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Sophia Milanov (Heidelberg University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/sophiamilanov)       
 - [Casey Law](http://caseyjlaw.github.io) (UC Berkeley) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (https://github.com/caseyjlaw)       
 - [Vinayak Mathur] (http://vinayakmathur.com) (Manipal University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/vin101) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/vin_mathur) [![linkedin icon](http://i.imgur.com/CESU50A.png)](https://in.linkedin.com/in/vin101)
-- [Jennifer Sobeck] (UVA)
+- [Jennifer Sobeck](http://www.people.virginia.edu/~jss7qg/Home.html) (UVA)
 - [Zach Pace](http://zpace.github.io) (UWisc) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)] (http://www.github.com/zpace) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/zpacefromspace)
 - [Rodolfo "Rudy" Montez](http://rudyphd.com) (SAO) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/rudyphd) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/rudy_phd)     
 - [Malak Olamaie]( http://www.astro.phy.cam.ac.uk/directory/malak-olamaie-dr) (Cambridge University) [![github  icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/mo323/)   
