@@ -41,3 +41,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - Bridget Bertoni (Stanford)
 - [Matt Mechtley](http://biphenyl.org) (Arizona State) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mmechtley) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/biphenyl)
 - Mike Baumer (Stanford) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mbaumer)
+- [Adam Becker](http://freelanceastro.com) (Freelance) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/freelanceastro/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/freelanceastro/)
