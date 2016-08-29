@@ -9,6 +9,7 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 * **The Gaia First Data Release**: What is it, and why could you care? *TEACHER NEEDED*
 
 * **Introduction to TensorFlow**: *TEACHER NEEDED*
+* **Introduction to Databases**: *TEACHER NEEDED* (a la Juptyer notebook)
 
 ### Last years' breakouts:
 
