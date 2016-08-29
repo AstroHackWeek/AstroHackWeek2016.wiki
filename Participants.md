@@ -40,3 +40,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 - [Madhura Killedar](https://www.burnet.edu.au/staff_members/468_madhura_killedar) (Burnet Institute) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/DrMud) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/piccolomud)
 - Bridget Bertoni (Stanford)
 - [Matt Mechtley](http://biphenyl.org) (Arizona State) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mmechtley) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/biphenyl)
+- Mike Baumer (Stanford) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mbaumer)
