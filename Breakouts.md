@@ -8,6 +8,8 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 
 * **The Gaia First Data Release**: What is it, and why could you care? *TEACHER NEEDED*
 
+* **Introduction to TensorFlow**: *TEACHER NEEDED*
+
 ### Last years' breakouts:
 
 Here are some of the breakouts that happened at last two Astro Hack Weeks.
