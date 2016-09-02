@@ -28,3 +28,9 @@ If you are registered for the hack week, please take a minute to do the followin
 - Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
 
 The success of this hack week is up to you: come prepared to collaborate on some awesome new topics!
+
+ ###Badge/Shield
+
+You should also add the Astro Hack Week shield badge to the GitHub README.md file of your hack's source code by including the following markdown code:
+
+![badge-img](https://img.shields.io/badge/Made%20at-AstroHackWeek%20-blue.svg)
