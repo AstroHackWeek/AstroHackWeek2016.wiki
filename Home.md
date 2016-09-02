@@ -33,8 +33,8 @@ The success of this hack week is up to you: come prepared to collaborate on some
 
 You should also add the Astro Hack Week shield badge to the GitHub README.md file of your hack's source code by including the following markdown code:
 
-    ![badge-img](https://img.shields.io/badge/Made%20at-AstroHackWeek%20-blue.svg)
+    ![badge-img](https://img.shields.io/badge/Made%20at-%23AstroHackWeek-8063d5.svg?style=flat)
 
-![badge-img](https://img.shields.io/badge/Made%20at-AstroHackWeek%20-blue.svg)
+![badge-img](https://img.shields.io/badge/Made%20at-%23AstroHackWeek-8063d5.svg?style=flat)
 
 This is also helps us to demonstrate 'impact'.
